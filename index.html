@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Unit Converter</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f4f8;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .converter {
+      background: white;
+      max-width: 400px;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .converter h2 {
+      font-size: 20px;
+      color: #555;
+    }
+    .converter input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      margin-bottom: 10px;
+      font-size: 16px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    .result {
+      font-weight: bold;
+      color: #1a73e8;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Metric to Imperial Unit Converter</h1>
+  <input type="color">
+
+  <div class="converter">
+    <h2>🌡️ Temperature (Celsius → Fahrenheit)</h2>
+    <input type="number" id="celsius" placeholder="Enter Celsius" oninput="convertTemperature()" />
+    <div class="result" id="fahrenheitResult">Fahrenheit: —</div>
+  </div>
+
+  <div class="converter">
+    <h2>⚖️ Weight (Kilograms → Pounds)</h2>
+    <input type="number" id="kilograms" placeholder="Enter Kilograms" oninput="convertWeight()" />
+    <div class="result" id="poundsResult">Pounds: —</div>
+  </div>
+
+  <div class="converter">
+    <h2>📏 Distance (Kilometers → Miles)</h2>
+    <input type="number" id="kilometers" placeholder="Enter Kilometers" oninput="convertDistance()" />
+    <div class="result" id="milesResult">Miles: —</div>
+  </div>
+
+  <script>
+    function convertTemperature() {
+      const celsius = parseFloat(document.getElementById("celsius").value);
+      const fahrenheit = (celsius * 9/5) + 32;
+      document.getElementById("fahrenheitResult").textContent = 
+        isNaN(fahrenheit) ? "Fahrenheit: —" : `Fahrenheit: ${fahrenheit.toFixed(2)}°F`;
+    }
+
+    function convertWeight() {
+      const kg = parseFloat(document.getElementById("kilograms").value);
+      const pounds = kg * 2.20462;
+      document.getElementById("poundsResult").textContent = 
+        isNaN(pounds) ? "Pounds: —" : `Pounds: ${pounds.toFixed(2)} lbs`;
+    }
+
+    function convertDistance() {
+      const km = parseFloat(document.getElementById("kilometers").value);
+      const miles = km * 0.621371;
+      document.getElementById("milesResult").textContent = 
+        isNaN(miles) ? "Miles: —" : `Miles: ${miles.toFixed(2)} mi`;
+    }
+  </script>
+
+</body>
+</html>
