@@ -17,5 +17,5 @@ Built with **HTML, CSS, and JavaScript** — no frameworks required.
 
 ## 📸 Preview
 
-```markdown
+
 ![Unit Converter Preview](preview.png)
