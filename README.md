@@ -1,21 +1,19 @@
-# 📏 Metric to Imperial Unit Converter
+# Metric to Imperial Converter
 
-A simple and responsive web-based unit converter that helps you convert between metric and imperial units.  
-Built with **HTML, CSS, and JavaScript** — no frameworks required.
+**Browser utility · Temperature · Mass · Distance**
 
----
+A single-page calculator for converting Celsius to Fahrenheit, kilograms to pounds and kilometers to miles.
 
-## 🚀 Features
+![Metric to Imperial Converter preview](preview.png)
 
-- 🌡️ Convert **Celsius → Fahrenheit**  
-- ⚖️ Convert **Kilograms → Pounds**  
-- 📏 Convert **Kilometers → Miles**  
-- Clean, modern, and responsive UI  
-- Instant results as you type  
+## Try three conversions
 
----
+Open [index.html](index.html) in a browser and enter a value in the relevant section.
 
-## 📸 Preview
+| Input | Expected result |
+| --- | ---: |
+| 0 °C | 32 °F |
+| 1 kilogram | About 2.2 pounds |
+| 10 kilometers | About 6.2 miles |
 
-
-![Unit Converter Preview](preview.png)
+All three calculators share one page. Use the examples above to check the formulas after changing rounding or display precision.
